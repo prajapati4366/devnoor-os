@@ -1,0 +1,122 @@
+/**
+ * DEVNOOR OS Design Tokens
+ * Inspired by Google Stitch UI and high-end modern web applications.
+ */
+
+:root {
+  /* Fonts */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Courier New', Courier, monospace;
+
+  /* Brand Colors & Gradients */
+  --brand-primary: #3b82f6;       /* Vibrant blue */
+  --brand-primary-hover: #2563eb;
+  --brand-primary-light: rgba(59, 130, 246, 0.15);
+  --brand-secondary: #a855f7;     /* Vibrant purple */
+  --brand-secondary-hover: #c084fc;
+  --brand-secondary-light: rgba(168, 85, 247, 0.15);
+  
+  /* Gradients */
+  --grad-primary: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  --grad-accent: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%);
+  --grad-success: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  --grad-warning: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  --grad-error: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  --grad-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.01) 100%);
+  
+  /* Base Color Palette (Dark Theme Default for OS feel) */
+  --bg-level-0: #07080a;         /* Ultra dark space black background */
+  --bg-level-1: #0f1115;         /* Deep obsidian container background */
+  --bg-level-2: #161920;         /* Card / component surface */
+  --bg-level-3: #1f232d;         /* Elevated surfaces (menus, popovers) */
+  --bg-level-hover: rgba(255, 255, 255, 0.05); /* Hover states */
+
+  /* Text Colors */
+  --text-primary: #f8fafc;       /* Bright slate */
+  --text-secondary: #94a3b8;     /* Cool grey */
+  --text-tertiary: #64748b;      /* Muted slate */
+  --text-on-primary: #ffffff;    /* Text on primary buttons */
+
+  /* Borders & Dividers */
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-color-light: rgba(255, 255, 255, 0.04);
+  --border-color-hover: rgba(255, 255, 255, 0.16);
+
+  /* Glassmorphism & Translucency */
+  --glass-bg: rgba(15, 17, 21, 0.7);
+  --glass-bg-hover: rgba(22, 25, 32, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-shadow: rgba(0, 0, 0, 0.5);
+  --glass-blur: 20px;
+
+  /* Border Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Shadows (Elevations) */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px -2px rgba(0, 0, 0, 0.3), 0 2px 6px -1px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 12px 24px -4px rgba(0, 0, 0, 0.4), 0 4px 12px -2px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 24px 48px -8px rgba(0, 0, 0, 0.5), 0 8px 24px -4px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 15px rgba(59, 130, 246, 0.15);
+  --shadow-glow-success: 0 0 15px rgba(16, 185, 129, 0.15);
+  --shadow-glow-error: 0 0 15px rgba(239, 68, 68, 0.15);
+  --shadow-inset: inset 0 1px 1px 0 rgba(255, 255, 255, 0.05);
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem;  /* 40px */
+  --space-12: 3rem;    /* 48px */
+
+  /* Timing & Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: 350ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  /* Window Manager / OS Layers */
+  --z-desktop: 1;
+  --z-window: 10;
+  --z-window-focus: 20;
+  --z-taskbar: 100;
+  --z-popover: 200;
+  --z-modal: 1000;
+}
+
+/* Light Theme Variables (Configured for future toggling) */
+[data-theme="light"] {
+  --brand-primary: #2563eb;
+  --brand-primary-hover: #1d4ed8;
+  --brand-primary-light: rgba(37, 99, 235, 0.1);
+  --brand-secondary: #7c3aed;
+  --brand-secondary-hover: #6d28d9;
+  
+  --bg-level-0: #f8fafc;
+  --bg-level-1: #ffffff;
+  --bg-level-2: #f1f5f9;
+  --bg-level-3: #e2e8f0;
+  --bg-level-hover: rgba(0, 0, 0, 0.04);
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary: #94a3b8;
+  --text-on-primary: #ffffff;
+
+  --border-color: rgba(0, 0, 0, 0.08);
+  --border-color-light: rgba(0, 0, 0, 0.04);
+  --border-color-hover: rgba(0, 0, 0, 0.16);
+
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-bg-hover: rgba(255, 255, 255, 0.9);
+  --glass-border: rgba(0, 0, 0, 0.06);
+  --glass-shadow: rgba(0, 0, 0, 0.05);
+}
